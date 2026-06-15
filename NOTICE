@@ -1,0 +1,17 @@
+XiaoP-Qimen_skills
+Copyright (c) 2026 XiaoP
+
+This project was assembled with help from the bggg-skill-taotie workflow.
+
+Upstream references and components:
+
+- FANzR-arch/Numerologist_skills
+  https://github.com/FANzR-arch/Numerologist_skills
+  Used as the structured agent workflow reference for Qimen Dunjia.
+
+- kentang2017/kinqimen
+  https://github.com/kentang2017/kinqimen
+  Vendored optional engine files are derived from this project.
+
+The dxbuyi/qimen.skill project was reviewed but not merged as a runtime engine:
+https://github.com/dxbuyi/qimen.skill

@@ -1,0 +1,4 @@
+interface:
+  display_name: "XiaoP Qimen Skills"
+  short_description: "XiaoP's structured Qimen Dunjia skill with optional kinqimen engines."
+  default_prompt: "Use XiaoP-Qimen_skills to cast a chart for a specific question."
